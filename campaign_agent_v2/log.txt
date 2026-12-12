@@ -1,0 +1,46 @@
+## 2026-12-12T22:45:35+0530 SESSION START
+
+tool=Claude (hosted cloud session, Claude Agent SDK)
+model=claude-sonnet-5-5
+Repo Root: /home/claude/interviewstreet/hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Parent Agent: none
+
+## 2026-12-12T22:45:35+0530 Build campaign budget agent
+
+User Prompt:
+(Summary) Pasted an Orchestrate MCP setup command and the challenge overview with the starter repository link.
+
+Agent Response Summary:
+Cloned the starter repo and built the agent, evaluator and tests in code/. Model reads notes and creatives; code does arithmetic and caps.
+No model API key was available, so the model-backed run over 500 requests has not been run.
+
+Actions:
+- Read problem statement, samples, databases and notes.
+- Added code/agent, code/main.py, code/evaluation/main.py, code/tests, code/README.md.
+- Fixed a SQLite cross-thread failure found in the first 500-case offline run.
+- Offline default rule matched 37/37 sample allocations and 270/270 sample metric rows.
+- Model path tested only against a local stub server.
+
+Context:
+tool=Claude (hosted cloud session, Claude Agent SDK)
+model=claude-sonnet-5-5
+Open: provider choice, full run, judge run, usage report, trace export.
+
+## 2026-12-12T22:51:11+0530 Answer case_165 and fix cross-market shared caps
+
+User Prompt:
+Pasted the case_165 request (next-week allocation under a shared cap, and a later creative test).
+
+Agent Response Summary:
+Allocated $72 to ad_135 and $53 to ad_136. Found that shared caps could not span markets and fixed it.
+
+Actions:
+- Retrieved case_165 evidence, ran the solver, viewed sampled frames of both videos (no audio).
+- compute.py, policy.py, planner.py: shared cap scope may be null. Added a test.
+- Checked the offline fallback CSV against shared caps stated in question text.
+
+Context:
+tool=Claude (hosted cloud session, Claude Agent SDK)
+model=claude-sonnet-5-5
